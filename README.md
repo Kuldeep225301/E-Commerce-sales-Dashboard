@@ -1,3 +1,6 @@
+<img width="1452" height="748" alt="Screenshot 2026-12-12 165701" src="https://github.com/user-attachments/assets/1b8feb51-e5ff-4b80-bf50-0f35e372b354" />
+
+
 # E-Commerce Sales Dashboard (Power BI)
 
 An interactive Power BI dashboard analyzing e-commerce sales performance across **2023–2024**, tracking **$2.37M** in total sales, **$301K** in profit, and **20K** orders with dynamic filtering by month, customer segment, and state.
